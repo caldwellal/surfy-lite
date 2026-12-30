@@ -1,0 +1,12 @@
+# Godot editor / import cache
+.godot/
+*.translation
+
+# Exported builds and captured screenshots
+build/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

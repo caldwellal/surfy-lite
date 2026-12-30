@@ -1,0 +1,39 @@
+; Engine configuration file.
+; SurfyLite - a compact first-person surf game for Godot 4.8.
+
+config_version=5
+
+[application]
+
+config/name="SurfyLite"
+config/description="SurfyLite - a small first-person surf game."
+config/version="1.0.0"
+run/main_scene="res://scenes/main.tscn"
+config/icon="res://assets/icon.png"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/bg_color=Color(0.025, 0.063, 0.102, 1)
+boot_splash/show_image=false
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[physics]
+
+common/physics_ticks_per_second=100
+common/max_physics_steps_per_frame=8
+3d/default_gravity=0.0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.025, 0.063, 0.102, 1)
